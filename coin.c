@@ -3,14 +3,8 @@
 #include <time.h>
 
 int main() {
-    char name[50]; // 追加：名前を保存する変数
     int heads = 0;
     int tails = 0;
-
-    // 追加：名前の入力と挨拶
-    printf("Who are you?\n> ");
-    scanf("%49s", name);
-    printf("Hello, %s!\n", name);
 
     srand((unsigned int)time(NULL));
 
@@ -27,6 +21,12 @@ int main() {
     }
 
     printf("Heads: %d, Tails: %d\n", heads, tails);
+
+    if (heads > tails) {
+        printf("You won!\n");
+    } else {
+        printf("You lost!\n");
+    }
 
     return 0;
 }
